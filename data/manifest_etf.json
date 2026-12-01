@@ -1,117 +1,117 @@
 {
-  "updated_kst": "2026-11-28 12:36:01",
+  "updated_kst": "2026-12-01 19:15:25",
   "files": [
     {
       "file": "KORU_ETF_D.csv",
       "source": "Yahoo/query1",
-      "bars": 2514,
-      "first": "2016-11-28 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "bars": 2512,
+      "first": "2016-12-01 00:00:00",
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "KORU_ETF_W.csv",
       "source": "Yahoo/query1",
-      "bars": 522,
+      "bars": 523,
       "first": "2016-12-02 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "EWY_ETF_D.csv",
       "source": "Yahoo/query1",
-      "bars": 2514,
-      "first": "2016-11-28 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "bars": 2512,
+      "first": "2016-12-01 00:00:00",
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "EWY_ETF_W.csv",
       "source": "Yahoo/query1",
-      "bars": 522,
+      "bars": 523,
       "first": "2016-12-02 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "SOXL_ETF_D.csv",
       "source": "Yahoo/query1",
-      "bars": 2514,
-      "first": "2016-11-28 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "bars": 2512,
+      "first": "2016-12-01 00:00:00",
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "SOXL_ETF_W.csv",
       "source": "Yahoo/query1",
-      "bars": 522,
+      "bars": 523,
       "first": "2016-12-02 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "SOXX_ETF_D.csv",
       "source": "Yahoo/query1",
-      "bars": 2514,
-      "first": "2016-11-28 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "bars": 2512,
+      "first": "2016-12-01 00:00:00",
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "SOXX_ETF_W.csv",
       "source": "Yahoo/query1",
-      "bars": 522,
+      "bars": 523,
       "first": "2016-12-02 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "QQQ_ETF_D.csv",
       "source": "Yahoo/query1",
-      "bars": 2514,
-      "first": "2016-11-28 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "bars": 2512,
+      "first": "2016-12-01 00:00:00",
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "QQQ_ETF_W.csv",
       "source": "Yahoo/query1",
-      "bars": 522,
+      "bars": 523,
       "first": "2016-12-02 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "TQQQ_ETF_D.csv",
       "source": "Yahoo/query1",
-      "bars": 2514,
-      "first": "2016-11-28 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "bars": 2512,
+      "first": "2016-12-01 00:00:00",
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "TQQQ_ETF_W.csv",
       "source": "Yahoo/query1",
-      "bars": 522,
+      "bars": 523,
       "first": "2016-12-02 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "SMH_ETF_D.csv",
       "source": "Yahoo/query1",
-      "bars": 2514,
-      "first": "2016-11-28 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "bars": 2512,
+      "first": "2016-12-01 00:00:00",
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "SMH_ETF_W.csv",
       "source": "Yahoo/query1",
-      "bars": 522,
+      "bars": 523,
       "first": "2016-12-02 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "NVDA_ETF_D.csv",
       "source": "Yahoo/query1",
-      "bars": 2514,
-      "first": "2016-11-28 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "bars": 2512,
+      "first": "2016-12-01 00:00:00",
+      "last": "2026-11-30 00:00:00"
     },
     {
       "file": "NVDA_ETF_W.csv",
       "source": "Yahoo/query1",
-      "bars": 522,
+      "bars": 523,
       "first": "2016-12-02 00:00:00",
-      "last": "2026-11-27 00:00:00"
+      "last": "2026-11-30 00:00:00"
     }
   ]
 }
