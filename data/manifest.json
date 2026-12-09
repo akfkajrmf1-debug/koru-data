@@ -1,105 +1,105 @@
 {
-  "updated_kst": "2026-12-09 08:03:02",
+  "updated_kst": "2026-12-09 16:42:50",
   "files": [
     {
       "file": "KORUUSDT_5.csv",
       "symbol": "KORUUSDT",
       "interval": "5",
       "source": "Gate.io",
-      "bars": 35274,
-      "added": 134,
+      "bars": 35378,
+      "added": 104,
       "first": "2026-08-08 20:35:00",
-      "last": "2026-12-09 08:00:00"
+      "last": "2026-12-09 16:40:00"
     },
     {
       "file": "KORUUSDT_15.csv",
       "symbol": "KORUUSDT",
       "interval": "15",
       "source": "Gate.io",
-      "bars": 12092,
-      "added": 45,
+      "bars": 12126,
+      "added": 34,
       "first": "2026-08-05 09:15:00",
-      "last": "2026-12-09 08:00:00"
+      "last": "2026-12-09 16:30:00"
     },
     {
       "file": "KORUUSDT_60.csv",
       "symbol": "KORUUSDT",
       "interval": "60",
       "source": "Gate.io",
-      "bars": 3354,
-      "added": 12,
+      "bars": 3362,
+      "added": 8,
       "first": "2026-07-22 15:00:00",
-      "last": "2026-12-09 08:00:00"
+      "last": "2026-12-09 16:00:00"
     },
     {
       "file": "KORUUSDT_240.csv",
       "symbol": "KORUUSDT",
       "interval": "240",
       "source": "Gate.io",
-      "bars": 839,
-      "added": 3,
+      "bars": 841,
+      "added": 2,
       "first": "2026-07-22 13:00:00",
-      "last": "2026-12-09 05:00:00"
+      "last": "2026-12-09 13:00:00"
     },
     {
       "file": "KORUUSDT_D.csv",
       "symbol": "KORUUSDT",
       "interval": "D",
       "source": "Gate.io",
-      "bars": 140,
-      "added": 0,
+      "bars": 141,
+      "added": 1,
       "first": "2026-07-22 09:00:00",
-      "last": "2026-12-08 09:00:00"
+      "last": "2026-12-09 09:00:00"
     },
     {
       "file": "SOXLUSDT_5.csv",
       "symbol": "SOXLUSDT",
       "interval": "5",
       "source": "Gate.io",
-      "bars": 35275,
-      "added": 134,
+      "bars": 35378,
+      "added": 103,
       "first": "2026-08-08 20:35:00",
-      "last": "2026-12-09 08:05:00"
+      "last": "2026-12-09 16:40:00"
     },
     {
       "file": "SOXLUSDT_15.csv",
       "symbol": "SOXLUSDT",
       "interval": "15",
       "source": "Gate.io",
-      "bars": 12092,
-      "added": 45,
+      "bars": 12127,
+      "added": 35,
       "first": "2026-08-05 09:15:00",
-      "last": "2026-12-09 08:00:00"
+      "last": "2026-12-09 16:45:00"
     },
     {
       "file": "SOXLUSDT_60.csv",
       "symbol": "SOXLUSDT",
       "interval": "60",
       "source": "Gate.io",
-      "bars": 3398,
-      "added": 12,
+      "bars": 3406,
+      "added": 8,
       "first": "2026-07-20 19:00:00",
-      "last": "2026-12-09 08:00:00"
+      "last": "2026-12-09 16:00:00"
     },
     {
       "file": "SOXLUSDT_240.csv",
       "symbol": "SOXLUSDT",
       "interval": "240",
       "source": "Gate.io",
-      "bars": 1224,
-      "added": 3,
+      "bars": 1226,
+      "added": 2,
       "first": "2026-05-19 09:00:00",
-      "last": "2026-12-09 05:00:00"
+      "last": "2026-12-09 13:00:00"
     },
     {
       "file": "SOXLUSDT_D.csv",
       "symbol": "SOXLUSDT",
       "interval": "D",
       "source": "Gate.io",
-      "bars": 209,
-      "added": 0,
+      "bars": 210,
+      "added": 1,
       "first": "2026-05-14 09:00:00",
-      "last": "2026-12-08 09:00:00"
+      "last": "2026-12-09 09:00:00"
     }
   ]
 }
