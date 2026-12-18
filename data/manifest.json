@@ -1,35 +1,35 @@
 {
-  "updated_kst": "2026-12-19 05:00:12",
+  "updated_kst": "2026-12-19 08:31:16",
   "files": [
     {
       "file": "KORUUSDT_5.csv",
       "symbol": "KORUUSDT",
       "interval": "5",
       "source": "Gate.io",
-      "bars": 38118,
-      "added": 54,
+      "bars": 38160,
+      "added": 42,
       "first": "2026-08-08 20:35:00",
-      "last": "2026-12-19 05:00:00"
+      "last": "2026-12-19 08:30:00"
     },
     {
       "file": "KORUUSDT_15.csv",
       "symbol": "KORUUSDT",
       "interval": "15",
       "source": "Gate.io",
-      "bars": 13040,
-      "added": 18,
+      "bars": 13054,
+      "added": 14,
       "first": "2026-08-05 09:15:00",
-      "last": "2026-12-19 05:00:00"
+      "last": "2026-12-19 08:30:00"
     },
     {
       "file": "KORUUSDT_60.csv",
       "symbol": "KORUUSDT",
       "interval": "60",
       "source": "Gate.io",
-      "bars": 3591,
-      "added": 5,
+      "bars": 3594,
+      "added": 3,
       "first": "2026-07-22 15:00:00",
-      "last": "2026-12-19 05:00:00"
+      "last": "2026-12-19 08:00:00"
     },
     {
       "file": "KORUUSDT_240.csv",
@@ -37,7 +37,7 @@
       "interval": "240",
       "source": "Gate.io",
       "bars": 899,
-      "added": 2,
+      "added": 0,
       "first": "2026-07-22 13:00:00",
       "last": "2026-12-19 05:00:00"
     },
@@ -56,30 +56,30 @@
       "symbol": "SOXLUSDT",
       "interval": "5",
       "source": "Gate.io",
-      "bars": 38118,
-      "added": 53,
+      "bars": 38160,
+      "added": 42,
       "first": "2026-08-08 20:35:00",
-      "last": "2026-12-19 05:00:00"
+      "last": "2026-12-19 08:30:00"
     },
     {
       "file": "SOXLUSDT_15.csv",
       "symbol": "SOXLUSDT",
       "interval": "15",
       "source": "Gate.io",
-      "bars": 13040,
-      "added": 18,
+      "bars": 13054,
+      "added": 14,
       "first": "2026-08-05 09:15:00",
-      "last": "2026-12-19 05:00:00"
+      "last": "2026-12-19 08:30:00"
     },
     {
       "file": "SOXLUSDT_60.csv",
       "symbol": "SOXLUSDT",
       "interval": "60",
       "source": "Gate.io",
-      "bars": 3635,
-      "added": 5,
+      "bars": 3638,
+      "added": 3,
       "first": "2026-07-20 19:00:00",
-      "last": "2026-12-19 05:00:00"
+      "last": "2026-12-19 08:00:00"
     },
     {
       "file": "SOXLUSDT_240.csv",
@@ -87,7 +87,7 @@
       "interval": "240",
       "source": "Gate.io",
       "bars": 1284,
-      "added": 2,
+      "added": 0,
       "first": "2026-05-19 09:00:00",
       "last": "2026-12-19 05:00:00"
     },
